@@ -1,0 +1,194 @@
+[
+  {
+    "english": "accuracy",
+    "ukrainian": "точність",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "ATM (automated teller machine)",
+    "ukrainian": "банкомат",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "by means of",
+    "ukrainian": "за допомогою",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "CAD (Computer-Aided Design)",
+    "ukrainian": "комп'ютеризоване проєктування",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "communication",
+    "ukrainian": "зв'язок",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "customer",
+    "ukrainian": "клієнт, покупець",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "enquiry",
+    "ukrainian": "запит",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "equipment",
+    "ukrainian": "обладнання",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "hardware",
+    "ukrainian": "апаратне забезпечення",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "insurance",
+    "ukrainian": "страхування",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "software",
+    "ukrainian": "програмне забезпечення",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to be in charge of",
+    "ukrainian": "бути відповідальним за",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to design",
+    "ukrainian": "проєктувати",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to emerge",
+    "ukrainian": "виникати, з'являтися",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to encrypt",
+    "ukrainian": "шифрувати",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to enhance",
+    "ukrainian": "збільшувати, покращувати",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to evaluate",
+    "ukrainian": "оцінювати",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to examine",
+    "ukrainian": "оглядати, досліджувати",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to permit",
+    "ukrainian": "дозволяти",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to provide",
+    "ukrainian": "забезпечувати",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to record",
+    "ukrainian": "записувати",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to store",
+    "ukrainian": "зберігати",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "to supply",
+    "ukrainian": "постачати",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  },
+  {
+    "english": "versatility",
+    "ukrainian": "універсальність, різнобічність",
+    "correct": 0,
+    "incorrect": 0,
+    "consecutiveCorrect": 0,
+    "status": "learning"
+  }
+]
